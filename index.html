@@ -496,7 +496,56 @@
         .buybar .btn { flex: 0 0 20rem; }
       }
     </style>
-  </head>
+  
+    <style>
+      /* ===== EXEMPLO: identidade verde (somente cores) ===== */
+      :root {
+        --accent: #24543D;
+        --accent-strong: #24543D;
+        --cta-bg: #24543D;
+        --cta-ink: #ffffff;
+        --gold: #C6A15B;
+        --green-2: #367653;
+        --green-soft: #E8F1E9;
+      }
+      .btn { background: #24543D; color: #ffffff; border-radius: 0.6rem; transition: background 0.2s ease; }
+      .btn:hover { background: #367653; }
+      h2 { color: #24543D; }
+      .hero .subtitle { color: #367653; }
+      .hero h1 { color: #24543D; }
+      .price-box { border: 2px solid #C6A15B; }
+      .price-box .launch-label { color: #C6A15B; }
+      .price-box .price { color: #24543D; }
+      .price-box .perday { color: #367653; font-weight: 600; }
+      .quick-points li { border-color: #367653; color: #24543D; }
+      .seal { color: #24543D; }
+      .visual-block .body h3 { color: #24543D; }
+      .list-visual { background: #E8F1E9; }
+      .list-row .box { border-color: #367653; }
+      .included { background: #E8F1E9; border-color: #367653; }
+      .included li::before { color: #24543D; }
+      .print-note { background: #E8F1E9; }
+      .stack-total { color: #24543D; }
+      .stack-total strong { color: #24543D; }
+      .final .price-line { color: #24543D; }
+      .guarantee { background: #E8F1E9; border-color: #367653; }
+      .guarantee .days { color: #24543D; }
+      .guarantee .days::before {
+        content: "\2713";
+        display: flex; align-items: center; justify-content: center;
+        width: 3rem; height: 3rem; margin: 0 auto 0.75rem;
+        border-radius: 50%; background: #24543D; color: #ffffff;
+        font-size: 1.6rem;
+      }
+      .faq summary { color: #24543D; }
+      @media (prefers-color-scheme: dark) {
+        :root { --accent: #8FC1A0; --accent-strong: #A9D3B8; --cta-bg: #2E6B4A; --cta-ink: #ffffff; }
+        .btn { background: #2E6B4A; } .btn:hover { background: #367653; }
+        h2, .hero h1, .price-box .price, .guarantee .days, .stack-total, .stack-total strong { color: #A9D3B8; }
+        .included, .guarantee, .list-visual, .print-note { background: #1E2B21; }
+      }
+    </style>
+</head>
   <body>
     <main class="wrap">
 
