@@ -545,6 +545,25 @@
         .included, .guarantee, .list-visual, .print-note { background: #1E2B21; }
       }
     </style>
+
+    <style>
+      /* ===== EXEMPLO: blocos de confianca ===== */
+      .anchor-line { font-size: 1.15rem; color: var(--muted); margin: 0 0 0.25rem; }
+      .anchor-line s { color: #b0483e; font-weight: 700; }
+      .trust-block {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 0.75rem; padding: 1.5rem 1.25rem 0.75rem;
+        box-shadow: var(--shadow);
+      }
+      .trust-block p { color: var(--muted); }
+      .trust-block p strong { color: var(--ink); }
+      .routine-list { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: 0.75rem; }
+      .routine-list li { background: #E8F1E9; border-radius: 0.6rem; padding: 0.9rem 1rem; }
+      .routine-list strong { color: #24543D; display: block; font-family: "Playfair Display", Georgia, serif; }
+      .routine-list span { color: var(--muted); font-size: 1.08rem; }
+      .author-sign { font-family: "Playfair Display", Georgia, serif; font-weight: 700; color: #24543D; margin-bottom: 1rem; }
+      @media (prefers-color-scheme: dark) { .routine-list li { background: #1E2B21; } .routine-list strong, .author-sign { color: #A9D3B8; } }
+    </style>
 </head>
   <body>
     <main class="wrap">
@@ -564,6 +583,7 @@
         <p class="promise">Atravesse os 21 dias <strong>sem ficar perdido no que ler, orar e comer</strong> — com um roteiro simples para cada dia, do primeiro ao último.</p>
         <div class="price-box">
           <p class="launch-label">Preço de lançamento</p>
+          <p class="anchor-line">De <s>R$ 199</s> por apenas</p>
           <div class="price">R$ 27<small>,00</small></div>
           <p class="perday">Menos de R$ 1,30 por dia</p>
           <p class="terms">Pagamento único · sem mensalidade</p>
@@ -578,6 +598,16 @@
           <p class="seal">✓ Garantia de 7 dias — compra sem risco</p>
         </div>
       </header>
+
+      <!-- Identificacao -->
+      <section aria-labelledby="identificacao">
+        <h2 id="identificacao">Você já tentou antes — e parou no meio?</h2>
+        <div class="trust-block">
+          <p>Talvez você já tenha começado um jejum cheia de vontade — e parado no terceiro ou quarto dia. <strong>Não foi falta de fé.</strong> Foi falta de um caminho claro: ninguém te disse o que ler, o que orar e o que comer em cada dia, e a culpa que vem depois acaba com a vontade de tentar de novo.</p>
+          <p>Este guia existe para isso: <strong>um roteiro pronto, dia por dia</strong>, para você não depender de improviso nem de força de vontade — só seguir a ordem e atravessar os 21 dias.</p>
+        </div>
+      </section>
+
 
       <!-- 2. O que tem dentro -->
       <section aria-labelledby="dentro">
@@ -645,6 +675,18 @@
       </section>
 
 
+      
+      <!-- Rotina do dia -->
+      <section aria-labelledby="rotina">
+        <h2 id="rotina">Como é um dia com o guia</h2>
+        <ul class="routine-list">
+          <li><strong>De manhã</strong><span>Você abre o guia e lê a passagem e a reflexão do dia — já está indicado, sem procurar nada.</span></li>
+          <li><strong>Na oração</strong><span>A oração guiada do dia está escrita: é só orar com ela, com calma.</span></li>
+          <li><strong>Nas refeições</strong><span>O cardápio do dia já está pronto — café, almoço, jantar e lanche — com a lista de compras da semana feita.</span></li>
+          <li><strong>À noite</strong><span>Você marca o checklist do dia e anota como foi. No dia seguinte, é só virar a página.</span></li>
+        </ul>
+      </section>
+
       <!-- Veja por dentro -->
       <section aria-labelledby="por-dentro">
         <h2 id="por-dentro">Veja por dentro do guia</h2>
@@ -662,6 +704,17 @@
             <img src="por-dentro-3.jpg" alt="Página de receitas rápidas e simples do guia, com ingredientes e modo de preparo" width="1100" height="1556" loading="lazy" />
             <figcaption>Receitas rápidas e simples, com ingredientes e preparo</figcaption>
           </figure>
+        </div>
+      </section>
+
+      
+      <!-- Quem preparou -->
+      <section aria-labelledby="autor">
+        <h2 id="autor">Quem preparou este guia</h2>
+        <div class="trust-block">
+          <p>O <strong>21 Dias com Daniel</strong> nasceu de uma constatação simples: muita gente quer fazer o jejum de janeiro, mas desiste por falta de organização — não de fé. Por isso, o material foi montado com calma, <strong>dia por dia sobre as passagens de Daniel 1 e Daniel 10</strong>, com cardápio brasileiro, ingredientes comuns e letra grande, para ser usado de verdade: na mesa da cozinha, na igreja e em família.</p>
+          <p>Sem promessas milagrosas e sem complicação: só um roteiro claro, do primeiro ao vigésimo primeiro dia.</p>
+          <p class="author-sign">— Equipe 21 Dias com Daniel</p>
         </div>
       </section>
 
@@ -747,7 +800,7 @@
       <section class="final" aria-labelledby="comecar">
         <h2 id="comecar">Comece o ano em oração, um dia de cada vez</h2>
         <p class="section-intro" style="max-width:34rem; margin:0 auto 1.25rem;">O guia está pronto, dia por dia. Você só precisa dar o primeiro passo.</p>
-        <p class="price-line">21 Dias com Daniel — R$ 27, pagamento único</p>
+        <p class="price-line">21 Dias com Daniel — de R$ 199 por R$ 27, pagamento único</p>
         <p class="perday">Menos de R$ 1,30 por dia</p>
         <a class="btn" data-cta="final" href="https://pay.cakto.com.br/76nd6g8_1491143">Quero o meu guia agora</a>
         <p class="seal">✓ Garantia de 7 dias — compra sem risco</p>
