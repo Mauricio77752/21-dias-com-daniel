@@ -564,21 +564,45 @@
       .author-sign { font-family: "Playfair Display", Georgia, serif; font-weight: 700; color: #24543D; margin-bottom: 1rem; }
       @media (prefers-color-scheme: dark) { .routine-list li { background: #1E2B21; } .routine-list strong, .author-sign { color: #A9D3B8; } }
     </style>
+
+    <style>
+      /* ===== EXEMPLO: headline do problema no topo ===== */
+      .hero-headline {
+        font-family: "Playfair Display", Georgia, serif;
+        font-weight: 700; color: #24543D;
+        font-size: clamp(1.08rem, 3.9vw, 1.55rem);
+        line-height: 1.22; text-align: center;
+        margin: 0.5rem 0 1.25rem;
+      }
+      .hero-headline .hl-turn {
+        color: #367653;
+        text-decoration: underline;
+        text-decoration-color: #C6A15B;
+        text-decoration-thickness: 3px;
+        text-underline-offset: 5px;
+      }
+      .product-name {
+        font-family: "Playfair Display", Georgia, serif;
+        font-weight: 700; color: #24543D;
+        font-size: 1.45rem; text-align: center; margin: 0 0 0.15rem;
+      }
+      @media (prefers-color-scheme: dark) {
+        .hero-headline { color: #A9D3B8; }
+        .hero-headline .hl-turn { color: #CDE7D4; }
+        .product-name { color: #A9D3B8; }
+      }
+    </style>
 </head>
   <body>
     <main class="wrap">
 
-      <!-- So hoje -->
-      <div class="today-banner" role="note">
-        <strong>SÓ HOJE (20/12):</strong> quem comprar hoje leva também os <strong>Cartões de Oração para Imprimir</strong> — válido até as 23h59 de hoje.
-      </div>
-
       <!-- 1. Topo -->
       <header class="hero">
+        <h1 class="hero-headline">Você ora e sente o céu em silêncio, começa o jejum cheia de fé e para no meio do caminho — <span class="hl-turn">não é falta de fé: é falta de direção.</span></h1>
         <figure>
           <img src="img-hero.webp" alt="Gravura em preto e branco de Daniel jovem sentado à mesa com legumes, grãos e água, olhando para a cidade ao fundo" width="1000" height="1250" fetchpriority="high" />
         </figure>
-        <h1>21 Dias com Daniel</h1>
+        <p class="product-name">21 Dias com Daniel</p>
         <p class="subtitle">Jejum guiado para começar o ano em oração</p>
         <p class="promise">Atravesse os 21 dias <strong>sem ficar perdido no que ler, orar e comer</strong> — com um roteiro simples para cada dia, do primeiro ao último.</p>
         <div class="price-box">
@@ -593,7 +617,6 @@
             <li>Receba na hora</li>
           </ul>
           <a class="btn" data-cta="hero" href="https://pay.cakto.com.br/76nd6g8_1491143">Quero começar os 21 dias</a>
-          <p class="today-note">Comprando <strong>hoje (20/12)</strong>, você leva também os <strong>Cartões de Oração para Imprimir</strong> — só até as 23h59 de hoje.</p>
           <p class="secure-note">Garantia de 7 dias, sem perguntas complicadas.</p>
           <p class="seal">✓ Garantia de 7 dias — compra sem risco</p>
         </div>
